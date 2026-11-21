@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/spandanar6707/DSA-JAVA/tree/master/0001-two-sum) |
+| [0283-move-zeroes](https://github.com/spandanar6707/DSA-JAVA/tree/master/0283-move-zeroes) |
 ## Hash Table
 |  |
 | ------- |
@@ -18,4 +19,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0242-valid-anagram](https://github.com/spandanar6707/DSA-JAVA/tree/master/0242-valid-anagram) |
+## Two Pointers
+|  |
+| ------- |
+| [0283-move-zeroes](https://github.com/spandanar6707/DSA-JAVA/tree/master/0283-move-zeroes) |
 <!---LeetCode Topics End-->
