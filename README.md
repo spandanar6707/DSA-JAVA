@@ -8,12 +8,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0136-single-number](https://github.com/spandanar6707/DSA-JAVA/tree/master/0136-single-number) |
 | [0169-majority-element](https://github.com/spandanar6707/DSA-JAVA/tree/master/0169-majority-element) |
 | [0283-move-zeroes](https://github.com/spandanar6707/DSA-JAVA/tree/master/0283-move-zeroes) |
+| [0349-intersection-of-two-arrays](https://github.com/spandanar6707/DSA-JAVA/tree/master/0349-intersection-of-two-arrays) |
 ## Hash Table
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/spandanar6707/DSA-JAVA/tree/master/0001-two-sum) |
 | [0169-majority-element](https://github.com/spandanar6707/DSA-JAVA/tree/master/0169-majority-element) |
 | [0242-valid-anagram](https://github.com/spandanar6707/DSA-JAVA/tree/master/0242-valid-anagram) |
+| [0349-intersection-of-two-arrays](https://github.com/spandanar6707/DSA-JAVA/tree/master/0349-intersection-of-two-arrays) |
 ## String
 |  |
 | ------- |
@@ -23,10 +25,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0169-majority-element](https://github.com/spandanar6707/DSA-JAVA/tree/master/0169-majority-element) |
 | [0242-valid-anagram](https://github.com/spandanar6707/DSA-JAVA/tree/master/0242-valid-anagram) |
+| [0349-intersection-of-two-arrays](https://github.com/spandanar6707/DSA-JAVA/tree/master/0349-intersection-of-two-arrays) |
 ## Two Pointers
 |  |
 | ------- |
 | [0283-move-zeroes](https://github.com/spandanar6707/DSA-JAVA/tree/master/0283-move-zeroes) |
+| [0349-intersection-of-two-arrays](https://github.com/spandanar6707/DSA-JAVA/tree/master/0349-intersection-of-two-arrays) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -43,4 +47,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0136-single-number](https://github.com/spandanar6707/DSA-JAVA/tree/master/0136-single-number) |
+## Binary Search
+|  |
+| ------- |
+| [0349-intersection-of-two-arrays](https://github.com/spandanar6707/DSA-JAVA/tree/master/0349-intersection-of-two-arrays) |
 <!---LeetCode Topics End-->
