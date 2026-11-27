@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0349-intersection-of-two-arrays](https://github.com/spandanar6707/DSA-JAVA/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/spandanar6707/DSA-JAVA/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0414-third-maximum-number](https://github.com/spandanar6707/DSA-JAVA/tree/master/0414-third-maximum-number) |
+| [0704-binary-search](https://github.com/spandanar6707/DSA-JAVA/tree/master/0704-binary-search) |
 | [1299-replace-elements-with-greatest-element-on-right-side](https://github.com/spandanar6707/DSA-JAVA/tree/master/1299-replace-elements-with-greatest-element-on-right-side) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/spandanar6707/DSA-JAVA/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 ## Hash Table
@@ -73,6 +74,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0349-intersection-of-two-arrays](https://github.com/spandanar6707/DSA-JAVA/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/spandanar6707/DSA-JAVA/tree/master/0350-intersection-of-two-arrays-ii) |
+| [0704-binary-search](https://github.com/spandanar6707/DSA-JAVA/tree/master/0704-binary-search) |
 ## Queue
 |  |
 | ------- |
