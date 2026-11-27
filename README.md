@@ -30,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0020-valid-parentheses](https://github.com/spandanar6707/DSA-JAVA/tree/master/0020-valid-parentheses) |
 | [0205-isomorphic-strings](https://github.com/spandanar6707/DSA-JAVA/tree/master/0205-isomorphic-strings) |
 | [0242-valid-anagram](https://github.com/spandanar6707/DSA-JAVA/tree/master/0242-valid-anagram) |
 | [0387-first-unique-character-in-a-string](https://github.com/spandanar6707/DSA-JAVA/tree/master/0387-first-unique-character-in-a-string) |
@@ -80,4 +81,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/spandanar6707/DSA-JAVA/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
+## Stack
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/spandanar6707/DSA-JAVA/tree/master/0020-valid-parentheses) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/spandanar6707/DSA-JAVA/tree/master/0020-valid-parentheses) |
 <!---LeetCode Topics End-->
