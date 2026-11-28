@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/spandanar6707/DSA-JAVA/tree/master/0001-two-sum) |
 | [0027-remove-element](https://github.com/spandanar6707/DSA-JAVA/tree/master/0027-remove-element) |
+| [0049-group-anagrams](https://github.com/spandanar6707/DSA-JAVA/tree/master/0049-group-anagrams) |
 | [0136-single-number](https://github.com/spandanar6707/DSA-JAVA/tree/master/0136-single-number) |
 | [0169-majority-element](https://github.com/spandanar6707/DSA-JAVA/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/spandanar6707/DSA-JAVA/tree/master/0217-contains-duplicate) |
@@ -20,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/spandanar6707/DSA-JAVA/tree/master/0001-two-sum) |
+| [0049-group-anagrams](https://github.com/spandanar6707/DSA-JAVA/tree/master/0049-group-anagrams) |
 | [0169-majority-element](https://github.com/spandanar6707/DSA-JAVA/tree/master/0169-majority-element) |
 | [0205-isomorphic-strings](https://github.com/spandanar6707/DSA-JAVA/tree/master/0205-isomorphic-strings) |
 | [0217-contains-duplicate](https://github.com/spandanar6707/DSA-JAVA/tree/master/0217-contains-duplicate) |
@@ -32,12 +34,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/spandanar6707/DSA-JAVA/tree/master/0020-valid-parentheses) |
+| [0049-group-anagrams](https://github.com/spandanar6707/DSA-JAVA/tree/master/0049-group-anagrams) |
 | [0205-isomorphic-strings](https://github.com/spandanar6707/DSA-JAVA/tree/master/0205-isomorphic-strings) |
 | [0242-valid-anagram](https://github.com/spandanar6707/DSA-JAVA/tree/master/0242-valid-anagram) |
 | [0387-first-unique-character-in-a-string](https://github.com/spandanar6707/DSA-JAVA/tree/master/0387-first-unique-character-in-a-string) |
 ## Sorting
 |  |
 | ------- |
+| [0049-group-anagrams](https://github.com/spandanar6707/DSA-JAVA/tree/master/0049-group-anagrams) |
 | [0169-majority-element](https://github.com/spandanar6707/DSA-JAVA/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/spandanar6707/DSA-JAVA/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/spandanar6707/DSA-JAVA/tree/master/0242-valid-anagram) |
