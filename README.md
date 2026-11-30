@@ -42,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0205-isomorphic-strings](https://github.com/spandanar6707/DSA-JAVA/tree/master/0205-isomorphic-strings) |
 | [0242-valid-anagram](https://github.com/spandanar6707/DSA-JAVA/tree/master/0242-valid-anagram) |
 | [0387-first-unique-character-in-a-string](https://github.com/spandanar6707/DSA-JAVA/tree/master/0387-first-unique-character-in-a-string) |
+| [0392-is-subsequence](https://github.com/spandanar6707/DSA-JAVA/tree/master/0392-is-subsequence) |
 ## Sorting
 |  |
 | ------- |
@@ -62,6 +63,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0283-move-zeroes](https://github.com/spandanar6707/DSA-JAVA/tree/master/0283-move-zeroes) |
 | [0349-intersection-of-two-arrays](https://github.com/spandanar6707/DSA-JAVA/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/spandanar6707/DSA-JAVA/tree/master/0350-intersection-of-two-arrays-ii) |
+| [0392-is-subsequence](https://github.com/spandanar6707/DSA-JAVA/tree/master/0392-is-subsequence) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -105,4 +107,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0219-contains-duplicate-ii](https://github.com/spandanar6707/DSA-JAVA/tree/master/0219-contains-duplicate-ii) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0392-is-subsequence](https://github.com/spandanar6707/DSA-JAVA/tree/master/0392-is-subsequence) |
 <!---LeetCode Topics End-->
