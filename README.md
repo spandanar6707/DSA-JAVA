@@ -97,6 +97,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0035-search-insert-position](https://github.com/spandanar6707/DSA-JAVA/tree/master/0035-search-insert-position) |
+| [0069-sqrtx](https://github.com/spandanar6707/DSA-JAVA/tree/master/0069-sqrtx) |
 | [0349-intersection-of-two-arrays](https://github.com/spandanar6707/DSA-JAVA/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/spandanar6707/DSA-JAVA/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0704-binary-search](https://github.com/spandanar6707/DSA-JAVA/tree/master/0704-binary-search) |
@@ -130,4 +131,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0724-find-pivot-index](https://github.com/spandanar6707/DSA-JAVA/tree/master/0724-find-pivot-index) |
 | [1413-minimum-value-to-get-positive-step-by-step-sum](https://github.com/spandanar6707/DSA-JAVA/tree/master/1413-minimum-value-to-get-positive-step-by-step-sum) |
+## Math
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/spandanar6707/DSA-JAVA/tree/master/0069-sqrtx) |
+## Newton's Method
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/spandanar6707/DSA-JAVA/tree/master/0069-sqrtx) |
 <!---LeetCode Topics End-->
