@@ -100,6 +100,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0069-sqrtx](https://github.com/spandanar6707/DSA-JAVA/tree/master/0069-sqrtx) |
 | [0349-intersection-of-two-arrays](https://github.com/spandanar6707/DSA-JAVA/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/spandanar6707/DSA-JAVA/tree/master/0350-intersection-of-two-arrays-ii) |
+| [0367-valid-perfect-square](https://github.com/spandanar6707/DSA-JAVA/tree/master/0367-valid-perfect-square) |
 | [0704-binary-search](https://github.com/spandanar6707/DSA-JAVA/tree/master/0704-binary-search) |
 ## Queue
 |  |
@@ -135,6 +136,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/spandanar6707/DSA-JAVA/tree/master/0069-sqrtx) |
+| [0367-valid-perfect-square](https://github.com/spandanar6707/DSA-JAVA/tree/master/0367-valid-perfect-square) |
 ## Newton's Method
 |  |
 | ------- |
