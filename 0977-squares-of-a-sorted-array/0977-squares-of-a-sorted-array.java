@@ -4,7 +4,7 @@ class Solution {
     int start = 0;
     int end = nums.length - 1;
     int index = nums.length - 1;
-    
+
     while(end >= start){
         if(nums[start] * nums[start] > nums[end] * nums[end]){
             ans[index] = nums[start] * nums[start];
@@ -16,6 +16,7 @@ class Solution {
         }
         index--;
     }
+
     return ans;
     }
 }
